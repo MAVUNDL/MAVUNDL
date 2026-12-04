@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Skhumbuzo Bembe — Software, Data and AI Engineer. Open to graduate roles." width="100%">
+<img src="./assets/hero.svg" alt="Skhumbuzo Bembe — Software Engineer: backend, data engineering, AI/ML and quantitative systems. Open to software engineering roles." width="100%">
 
 <br>
 
@@ -15,19 +15,21 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 👋 About me
+## About me
 
 <table>
 <tr>
 <td width="62%" valign="top">
 
-I'm a software and data engineer with a **BSc in Mathematics and Computer Science** from the
-**University of Johannesburg** (completed January 2026). I build backend systems, data pipelines
-and applied ML/AI tools — with a particular pull toward **finance**: trade validation in Murex,
-credit risk models on real bank datasets, and RAG pipelines over regulatory disclosures.
+I'm a **software engineer** with a **BSc in Mathematics and Computer Science** from the
+**University of Johannesburg**. I work across the stack of modern software — **backend services**,
+**data pipelines**, **machine learning / AI** and **quantitative modelling** — and I like problems where
+those meet: systems that have to be correct, fast and explainable.
 
-Right now I'm going deeper into **real-time data engineering** (Kafka, PyFlink) and
-**LLM-augmented backend systems**.
+I've shipped an open-source developer platform with signed binary-diff releases, a transactional
+backend with a double-entry ledger running in production, an event-driven ETL pipeline, a RAG system
+over long technical documents, and a graph neural network written from scratch in C. My maths
+background shows up in the work: I'm comfortable going from a model on paper to code in production.
 
 </td>
 <td width="38%" valign="top">
@@ -35,24 +37,28 @@ Right now I'm going deeper into **real-time data engineering** (Kafka, PyFlink) 
 **At a glance**
 
 - 🎓 BSc Maths & Computer Science, UJ
-- 🏦 Murex MX.3 trade validation
-- 📈 Credit risk models — 84% accuracy
-- ⚙️ Java · Spring Boot · Python · TypeScript
-- 🎯 Fintech · data engineering · applied ML
+- 🛠 Backend: Java, Spring Boot, Node.js, TypeScript
+- 🔄 Data: Kafka, PyFlink, SQL, ETL
+- 🤖 AI/ML: RAG, LLM apps, neural networks
+- 📐 Quant: risk models, valuation, statistics
 
 </td>
 </tr>
 </table>
 
+<br>
+
+<img src="./assets/capabilities.svg" alt="What I do: backend engineering, data engineering, AI and machine learning, quantitative systems" width="100%">
+
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🚀 Featured work
+## Featured work
 
 <a href="https://github.com/MAVUNDL/beacon-ota">
   <img src="https://raw.githubusercontent.com/MAVUNDL/beacon-ota/main/docs/assets/beacon-hero.svg" alt="Beacon — self-hosted over-the-air updates for React Native" width="100%">
 </a>
 
-### 🛰️ [Beacon — Self-hosted OTA updates for React Native](https://github.com/MAVUNDL/beacon-ota)
+### [Beacon — Self-hosted OTA updates for React Native](https://github.com/MAVUNDL/beacon-ota)
 
 An open-source platform for shipping JavaScript updates straight to React Native apps, without waiting
 for app-store review. Releases ship as **binary-diff patches** (a real update went out as 489 bytes
@@ -75,11 +81,11 @@ SDK, and support for PostgreSQL, MySQL and SQLite — verified end to end on a p
 <tr>
 <td width="50%" valign="top">
 
-### 🏦 [Trade Vault Banking System](https://github.com/MAVUNDL/Trade-Vault-Banking-System)
+### [Trade Vault — Transactional Ledger Platform](https://github.com/MAVUNDL/Trade-Vault-Banking-System)
 
-P2P supply-chain finance platform inspired by Investec's PB/CIB model. Private Banking clients fund
-corporate shipments through a real-time shadow ledger — double-entry accounting, atomic transactions,
-JWT-secured RBAC. **Live in production.**
+Full-stack platform where investors fund business shipments through a real-time ledger. Built on
+**double-entry accounting**, **atomic transactions** and **JWT-secured role-based access** — the core
+patterns of any system that moves value. **Live in production.**
 
 <img src="https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
 <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4">
@@ -89,10 +95,11 @@ JWT-secured RBAC. **Live in production.**
 </td>
 <td width="50%" valign="top">
 
-### 📄 [RAG System — IFRS 9 Disclosures](https://github.com/MAVUNDL/RAG-System)
+### [RAG System — Document Intelligence](https://github.com/MAVUNDL/RAG-System)
 
-Enterprise RAG pipeline analysing IFRS 9 banking disclosures, with automated metadata enrichment and
-retrieval tuned to minimise hallucination in a regulated context.
+Retrieval-augmented generation pipeline that answers questions over long, dense technical documents
+(tested on IFRS 9 disclosures), with automated metadata enrichment and retrieval tuned to keep LLM
+answers grounded in the source text.
 
 <img src="https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
@@ -104,10 +111,10 @@ retrieval tuned to minimise hallucination in a regulated context.
 <tr>
 <td width="50%" valign="top">
 
-### 📦 [Real-Time Retail ETL Pipeline](https://github.com/MAVUNDL/Real-Time-Event-Driven-Retail-ETL-Pipeline)
+### [Real-Time Event-Driven ETL Pipeline](https://github.com/MAVUNDL/Real-Time-Event-Driven-Retail-ETL-Pipeline)
 
-Event-driven retail data pipeline that reacts to events as they happen rather than batch polling,
-keeping downstream systems continuously in sync.
+Streaming data pipeline that processes retail events as they happen instead of batch polling,
+keeping downstream systems and analytics continuously in sync.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Event--Driven-1E3A8A?style=flat-square&logo=apachekafka&logoColor=white" alt="Event-driven">
@@ -116,10 +123,10 @@ keeping downstream systems continuously in sync.
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [GNN Image Classifier — Mineral Froth](https://github.com/MAVUNDL/Image-Classification-and-Similarity-Detection-using-A-Graph-Neural-Network)
+### [Graph Neural Network — From Scratch](https://github.com/MAVUNDL/Image-Classification-and-Similarity-Detection-using-A-Graph-Neural-Network)
 
-Computer-vision project classifying mineral flotation images by bubble size, powered by a Graph
-Neural Network built from scratch — no ML framework scaffolding.
+Computer-vision model that classifies flotation-froth images by bubble size, using a **graph neural
+network implemented from scratch in C** — no ML frameworks, just the maths.
 
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
 <img src="https://img.shields.io/badge/Graph_Theory-1E3A8A?style=flat-square" alt="Graph theory">
@@ -130,10 +137,10 @@ Neural Network built from scratch — no ML framework scaffolding.
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [E-Commerce REST API](https://github.com/MAVUNDL/E-Commerce-REST-API)
+### [E-Commerce REST API](https://github.com/MAVUNDL/E-Commerce-REST-API)
 
-Secure REST API for a Dell/Lenovo product catalogue, paired with a companion React Native
-storefront app.
+Secure REST API for a product catalogue with authentication and PostgreSQL persistence, consumed by a
+companion React Native storefront app.
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
@@ -142,9 +149,9 @@ storefront app.
 </td>
 <td width="50%" valign="top">
 
-### 💼 [Java Full-Stack AI Portfolio](https://github.com/MAVUNDL/Java-FullStack-AI-Portfolio)
+### [Full-Stack AI Portfolio](https://github.com/MAVUNDL/Java-FullStack-AI-Portfolio)
 
-Personal portfolio site — a Spring Boot API backing a Next.js frontend.
+Personal portfolio — a Spring Boot API backing a Next.js frontend.
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
@@ -157,7 +164,7 @@ Personal portfolio site — a Spring Boot API backing a Next.js frontend.
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 💼 Experience
+## Experience
 
 <table>
 <tr>
@@ -167,9 +174,9 @@ Personal portfolio site — a Spring Boot API backing a Next.js frontend.
 <sub>Jun 2025 – Jul 2025</sub>
 </td>
 <td valign="top">
-Trade booking and validation for Forex and Futures instruments in <b>Murex MX.3</b>; calculated
-discounting factors, capitalisation metrics and Economic P&amp;L for valuation workflows in a regulated
-financial-technology environment.
+Worked inside <b>Murex MX.3</b>, an enterprise trading and risk platform: booked and validated FX and
+futures trades, and computed discount factors, capitalisation metrics and economic P&amp;L for valuation
+workflows — learning how large, mission-critical systems are configured, tested and kept correct.
 </td>
 </tr>
 <tr>
@@ -179,8 +186,8 @@ financial-technology environment.
 <sub>Feb 2025 – Oct 2025</sub>
 </td>
 <td valign="top">
-Assessed <b>100+ student C++ submissions weekly</b> for correctness, efficiency and adherence to
-programming standards; gave structured feedback on data structures and algorithms.
+Reviewed <b>100+ C++ submissions every week</b> for correctness, efficiency and code quality, and gave
+structured feedback on data structures and algorithms — code review at volume.
 </td>
 </tr>
 <tr>
@@ -190,21 +197,21 @@ programming standards; gave structured feedback on data structures and algorithm
 <sub>Jan 2025 – Feb 2025</sub>
 </td>
 <td valign="top">
-Built and evaluated Python <b>credit risk models</b> end to end — data prep, feature engineering and
-model evaluation — reaching <b>84% accuracy</b> across 20+ engineered features, and translated outputs
-into risk-based decision strategies.
+Built Python <b>machine-learning models</b> end to end for credit risk — data preparation, feature
+engineering and evaluation — reaching <b>84% accuracy</b> with 20+ engineered features, and turned the
+outputs into decision strategies non-technical stakeholders could act on.
 </td>
 </tr>
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🧰 Tech stack
+## Tech stack
 
 <table>
 <tr>
 <td align="center" width="25%"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=java,cs,py,rust,nodejs,ts,cpp" alt="Java, C#, Python, Rust, Node.js, TypeScript, C++"></td>
+<td><img src="https://skillicons.dev/icons?i=java,py,ts,nodejs,cpp,c,cs,rust" alt="Java, Python, TypeScript, Node.js, C++, C, C#, Rust"></td>
 </tr>
 <tr>
 <td align="center"><b>Frameworks &amp; data</b></td>
@@ -212,7 +219,7 @@ into risk-based decision strategies.
 </tr>
 <tr>
 <td align="center"><b>Infra &amp; deployment</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,digitalocean,netlify,githubactions" alt="Docker, Kubernetes, AWS, Azure, DigitalOcean, Netlify, GitHub Actions"></td>
+<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,netlify,githubactions" alt="Docker, Kubernetes, AWS, Azure, Netlify, GitHub Actions"></td>
 </tr>
 <tr>
 <td align="center"><b>Tools</b></td>
@@ -222,7 +229,7 @@ into risk-based decision strategies.
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 
@@ -242,7 +249,7 @@ into risk-based decision strategies.
 
 <div align="center">
 
-### Open to graduate roles in fintech engineering, data engineering and applied ML/AI
+### Open to software engineering roles — backend, data, AI/ML and quantitative engineering
 
 <a href="mailto:skhumbuzo.bembe@outlook.com">skhumbuzo.bembe@outlook.com</a> ·
 <a href="https://www.linkedin.com/in/skhumbuzo-bembe-736602233">LinkedIn</a> ·
