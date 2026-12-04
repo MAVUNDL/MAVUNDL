@@ -22,7 +22,8 @@
 <td width="62%" valign="top">
 
 I'm a **software engineer** with a **BSc in Mathematics and Computer Science** from the
-**University of Johannesburg**. I work across the stack of modern software — **backend services**,
+**University of Johannesburg**, currently a Junior Software Engineer at **IMD Innovations** building
+C#/.NET services on Azure. I work across the stack of modern software — **backend services**,
 **data pipelines**, **machine learning / AI** and **quantitative modelling** — and I like problems where
 those meet: systems that have to be correct, fast and explainable.
 
@@ -36,8 +37,9 @@ background shows up in the work: I'm comfortable going from a model on paper to 
 
 **At a glance**
 
+- 💼 Junior Software Engineer @ IMD Innovations
 - 🎓 BSc Maths & Computer Science, UJ
-- 🛠 Backend: Java, Spring Boot, Node.js, TypeScript
+- 🛠 Backend: Java, Spring Boot, C#/.NET, Node.js
 - 🔄 Data: Kafka, PyFlink, SQL, ETL
 - 🤖 AI/ML: RAG, LLM apps, neural networks
 - 📐 Quant: risk models, valuation, statistics
@@ -169,6 +171,19 @@ Personal portfolio — a Spring Boot API backing a Next.js frontend.
 <table>
 <tr>
 <td width="28%" valign="top">
+<b>Junior Software Engineer</b><br>
+<sub>IMD Innovations · Support &amp; Development</sub><br>
+<sub>Aug 2026 – Present</sub>
+</td>
+<td valign="top">
+Build backend services in <b>C# and ASP.NET Core</b> with secure, token-authenticated REST APIs, and
+integrate cloud systems through <b>Microsoft Azure</b> and automated <b>Azure DevOps</b> pipelines. Develop
+cross-platform mobile apps with <b>Xamarin</b> backed by MS SQL Server and Redis, resolve Tier 3 production
+issues, and keep quality high with unit tests and clear technical documentation.
+</td>
+</tr>
+<tr>
+<td width="28%" valign="top">
 <b>Murex Analyst</b><br>
 <sub>Kion Consulting</sub><br>
 <sub>Jun 2025 – Jul 2025</sub>
@@ -187,7 +202,7 @@ workflows — learning how large, mission-critical systems are configured, teste
 </td>
 <td valign="top">
 Reviewed <b>100+ C++ submissions every week</b> for correctness, efficiency and code quality, and gave
-structured feedback on data structures and algorithms — code review at volume.
+structured feedback on bugs, logic errors and data-structure choices — code review at volume.
 </td>
 </tr>
 <tr>
@@ -199,7 +214,8 @@ structured feedback on data structures and algorithms — code review at volume.
 <td valign="top">
 Built Python <b>machine-learning models</b> end to end for credit risk — data preparation, feature
 engineering and evaluation — reaching <b>84% accuracy</b> with 20+ engineered features, and turned the
-outputs into decision strategies non-technical stakeholders could act on.
+outputs into decision strategies non-technical stakeholders could act on, while handling sensitive data under
+strict governance rules.
 </td>
 </tr>
 </table>
@@ -215,7 +231,7 @@ outputs into decision strategies non-technical stakeholders could act on.
 </tr>
 <tr>
 <td align="center"><b>Frameworks &amp; data</b></td>
-<td><img src="https://skillicons.dev/icons?i=spring,dotnet,express,react,nextjs,postgres,kafka" alt="Spring, .NET, Express, React, Next.js, PostgreSQL, Kafka"></td>
+<td><img src="https://skillicons.dev/icons?i=spring,dotnet,express,react,nextjs,postgres,redis,kafka" alt="Spring, .NET, Express, React, Next.js, PostgreSQL, Redis, Kafka"></td>
 </tr>
 <tr>
 <td align="center"><b>Infra &amp; deployment</b></td>
