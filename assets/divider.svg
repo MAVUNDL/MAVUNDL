@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="img" aria-label="">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" role="img" aria-label="">
   <defs>
     <linearGradient id="base" x1="0" x2="1">
-      <stop offset="0" stop-color="#1e3a8a" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#1e3a8a"/>
-      <stop offset="1" stop-color="#1e3a8a" stop-opacity="0"/>
+      <stop offset="0" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#4f46e5" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#4f46e5" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="spark" x1="0" x2="1">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#7dd3fc"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="5" width="1200" height="2" rx="1" fill="url(#base)"/>
-  <rect x="-240" y="4" width="240" height="4" rx="2" fill="url(#spark)">
-    <animate attributeName="x" values="-240;1200" dur="4s" repeatCount="indefinite"/>
+  <rect x="0" y="7" width="1200" height="2" rx="1" fill="url(#base)"/>
+  <circle cx="300" cy="8" r="3.5" fill="#0b1026" stroke="#818cf8" stroke-width="1.5"><animate attributeName="stroke" values="#818cf8;#38bdf8;#818cf8" dur="4s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="8" r="3.5" fill="#0b1026" stroke="#818cf8" stroke-width="1.5"><animate attributeName="stroke" values="#818cf8;#38bdf8;#818cf8" dur="4s" begin="1.9s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="8" r="3.5" fill="#0b1026" stroke="#818cf8" stroke-width="1.5"><animate attributeName="stroke" values="#818cf8;#38bdf8;#818cf8" dur="4s" begin="2.9s" repeatCount="indefinite"/></circle>
+  <rect x="-200" y="6" width="200" height="4" rx="2" fill="url(#spark)">
+    <animate attributeName="x" values="-200;1200" dur="4s" repeatCount="indefinite"/>
   </rect>
 </svg>
